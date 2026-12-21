@@ -1,29 +1,29 @@
 # Daily Combined Summary
 
-Generated: 2026-12-18 12:51 UTC
+Generated: 2026-12-21 15:30 UTC
 
 ## Indizes
 
 | asset   | signal   |   confidence |   prob_up |    close | daily_return   | regime   |
 |:--------|:---------|-------------:|----------:|---------:|:---------------|:---------|
-| DAX     | HOLD     |         0.08 |      0.54 | 25331.2  | 0.15%          | neutral  |
-| ATX     | HOLD     |         0.05 |      0.48 |  6204.25 | 0.08%          | neutral  |
-| DOW     | HOLD     |         0.03 |      0.48 | 48982    | 0.06%          | neutral  |
-| NASDAQ  | SELL     |         0.15 |      0.43 | 24423.4  | 0.03%          | neutral  |
-| SP500   | HOLD     |         0.09 |      0.45 |  7198.04 | 0.05%          | neutral  |
-| NIKKEI  | SELL     |         0.39 |      0.31 | 60384.9  | 0.06%          | neutral  |
+| DAX     | HOLD     |         0.09 |      0.45 | 25788.9  | 0.01%          | neutral  |
+| ATX     | HOLD     |         0.01 |      0.5  |  6252.05 | 0.16%          | neutral  |
+| DOW     | SELL     |         0.35 |      0.32 | 49595.7  | -0.10%         | neutral  |
+| NASDAQ  | SELL     |         0.33 |      0.34 | 24885.8  | 0.27%          | neutral  |
+| SP500   | SELL     |         0.35 |      0.33 |  7302.84 | 0.06%          | neutral  |
+| NIKKEI  | SELL     |         0.12 |      0.44 | 61409.6  | -0.04%         | neutral  |
 
 ## Rohstoffe
 
 ```
-Run time (UTC): 2026-12-18 12:07:09
+Run time (UTC): 2026-12-21 14:28:49
 ==========================================================================================================================================================================
 ASSET         CLOSE     SCORE   SIGNAL       1-5D      2-3W      GPT 1-5D   GPT 2-3W   FINAL           DATA_OK  LAST_BAR_UTC        AGE_s  AGE_h  ROWS  NAN_LAST  STALE  ZUSATZINFO
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-GOLD          3667.8    0.451   NO_TRADE   -0.0059  0.0005   Neutral   Neutral    NO_TRADE         True    2026-12-18        43629  12.12   128         0      0  Score unter Gold-Entry
-SILVER          42.7    0.455   NO_TRADE   0.0235   -0.0048  Neutral   Neutral    NO_TRADE         True    2026-12-18        43629  12.12   128         0      0  Score unter Silver-Entry
-NATURAL GAS      3.6    0.490   NO_TRADE   -0.0909  0.0585   Neutral   Neutral    NO_TRADE         True    2026-12-18        43629  12.12   128         0      0  Gas Neutralzone
-COPPER           5.4    0.478   NO_TRADE   0.0395   -0.0037  Neutral   Neutral    NO_TRADE         True    2026-12-18        43629  12.12   128         0      0  Score unter Copper-Entry
+GOLD          3639.8    0.522   NO_TRADE   -0.0263  0.0033   Neutral   Neutral    NO_TRADE         True    2026-12-21        52128  14.48   128         0      0  Score unter Gold-Entry
+SILVER          42.5    0.556   NO_TRADE   -0.0101  -0.0068  Neutral   Neutral    NO_TRADE         True    2026-12-21        52128  14.48   128         0      0  Score unter Silver-Entry
+NATURAL GAS      3.5    0.439   TRADE      -0.0919  0.0037   Neutral   Neutral    SHORT            True    2026-12-21        52128  14.48   128         0      0  Gas SHORT-Regel
+COPPER           5.5    0.580   TRADE      0.0481   -0.0015  Neutral   Neutral    LONG             True    2026-12-21        52129  14.48   128         0      0  Copper-Regel aktiv
 ==========================================================================================================================================================================
 
 SIGNAL ACCURACY (EVALUATED TRADES) – Horizon: 5 Trading Days
